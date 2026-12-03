@@ -3,6 +3,10 @@
 A casual, satirical territory-strategy game (Risk-style) on the map of Brazil.
 Fictional satire with original caricatures. No endorsement of any candidate or party.
 
+**Play:** https://warzil.com.br
+
+![A solo game in round 1: placing reinforcements on the map of Brazil](docs/screenshots/gameplay.png)
+
 ## Run locally
 
 ```bash
